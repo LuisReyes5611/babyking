@@ -1,0 +1,94 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+
+    /* Imagen de fondo */
+    background-image: url('../img/Fondo.jpg'); /* <-- aquí cambia a la carpeta img */
+    background-size: cover;       /* ocupa toda la pantalla */
+    background-position: center;  /* centra la imagen */
+    background-repeat: no-repeat;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+/* Contenedor del formulario */
+.form-container {
+    background-color: rgba(255, 255, 255, 0.85); /* semi-transparente */
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 400px;
+    text-align: center;
+}
+
+/* Título del formulario */
+.form-container h2 {
+    margin-bottom: 20px;
+    color: #ff7f50;
+}
+
+/* Estilos de los campos de entrada */
+.form-container input[type="email"],
+.form-container input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+/* Botón de login */
+.form-container input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #ff7f50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.form-container input[type="submit"]:hover {
+    background-color: #ff5722;
+}
+
+/* Enlace de registro */
+.form-container a {
+    color: #ff7f50;
+    text-decoration: none;
+}
+
+.form-container a:hover {
+    text-decoration: underline;
+}
+
+/* Botón volver */
+.btn-volver {
+    position: fixed; 
+    top: 20px;       
+    right: 20px;     
+    background-color: #f39c12; 
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: background-color 0.3s;
+}
+
+.btn-volver:hover {
+    background-color: #e67e22;
+}
+
+

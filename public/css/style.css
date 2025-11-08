@@ -1,0 +1,265 @@
+/* Fuente general */
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Quicksand', sans-serif;
+}
+
+body {
+    background-color: #fdfaf6;
+    color: #3b3b3b;
+}
+
+/* Encabezado */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f3e9dc;
+    padding: 15px 50px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+}
+
+.logo h1 {
+    font-size: 1.6em;
+    color: #7b6c55;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #3b3b3b;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #bca47b;
+}
+
+/* Hero */
+.hero {
+    background-image: url('img/hero-baby.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(59, 59, 59, 0.4);
+    top: 0;
+    left: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+}
+
+.hero h2 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background-color: #bca47b;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #a48d65;
+}
+
+/* Categorías */
+.categorias {
+    text-align: center;
+    padding: 60px 40px;
+}
+
+.categorias h2 {
+    font-size: 1.8em;
+    margin-bottom: 40px;
+    color: #7b6c55;
+}
+
+.grid-categorias {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+.categoria {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.categoria img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.categoria h3 {
+    padding: 15px;
+    color: #7b6c55;
+}
+
+.categoria:hover {
+    transform: translateY(-5px);
+}
+
+/* Nosotros */
+.nosotros {
+    background-color: #f6f1e7;
+    text-align: center;
+    padding: 60px 30px;
+}
+
+.nosotros h2 {
+    color: #7b6c55;
+    margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: #e7d9c5;
+    text-align: center;
+    padding: 30px 20px;
+    color: #3b3b3b;
+}
+
+.footer-content p {
+    margin: 8px 0;
+}
+
+.copy {
+    margin-top: 15px;
+    font-size: 0.9em;
+    color: #6c6c6c;
+}
+
+.banner-categoria {
+  background-color: #f6f1e7;
+  text-align: center;
+  padding: 60px 20px;
+  color: #7b6c55;
+}
+
+.banner-categoria h2 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+.productos {
+  padding: 50px 40px;
+}
+
+.grid-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+}
+
+.producto {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.producto:hover {
+  transform: translateY(-5px);
+}
+
+.producto img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.precio {
+  font-size: 1.1em;
+  color: #7b6c55;
+  margin: 8px 0;
+  font-weight: 600;
+}
+
+.descripcion {
+  font-size: 0.95em;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.stock {
+  font-size: 0.9em;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 5px 10px;
+  display: inline-block;
+}
+
+.disponible {
+  background-color: #e0f7e0;
+  color: #2e7d32;
+}
+
+.casi-agotado {
+  background-color: #fff5e0;
+  color: #a67c00;
+}
+
+.agotado {
+  background-color: #fde0e0;
+  color: #c62828;
+}
+
+.activo {
+  color: #bca47b;
+}

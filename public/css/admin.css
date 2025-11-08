@@ -1,0 +1,208 @@
+/* === Fuente y colores base === */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+:root {
+    --primary-color: #4b8efc;
+    --primary-hover: #3c7ae6;
+    --success-color: #4CAF50;
+    --danger-color: #e74c3c;
+    --light-bg: #f4f6fb;
+    --text-color: #333;
+    --border-radius: 8px;
+}
+
+/* === Estilos generales === */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--light-bg);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-top: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+    font-weight: 500;
+    margin: 10px;
+    display: inline-block;
+}
+
+a:hover {
+    color: var(--primary-hover);
+}
+
+/* === Contenedor general === */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* === Mensajes === */
+.alert-success {
+    background-color: #e3fcef;
+    color: var(--success-color);
+    padding: 10px 15px;
+    border-radius: var(--border-radius);
+    text-align: center;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+/* === Formularios === */
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+form input,
+form textarea,
+form select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: var(--border-radius);
+    width: 220px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 6px rgba(75, 142, 252, 0.4);
+}
+
+form input[type="submit"],
+form button {
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+form input[type="submit"]:hover,
+form button:hover {
+    background-color: var(--primary-hover);
+}
+
+/* === Tabla de productos === */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+thead {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+th, td {
+    text-align: center;
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* === Botones de acción === */
+button, .btn {
+    padding: 8px 14px;
+    border-radius: var(--border-radius);
+    font-size: 14px;
+}
+
+.btn-edit {
+    background-color: #ffc107;
+    color: #fff;
+    border: none;
+}
+
+.btn-edit:hover {
+    background-color: #e0a800;
+}
+
+.btn-delete {
+    background-color: var(--danger-color);
+    color: #fff;
+    border: none;
+}
+
+.btn-delete:hover {
+    background-color: #c0392b;
+}
+
+.btn-stock {
+    background-color: var(--success-color);
+    color: #fff;
+    border: none;
+}
+
+.btn-stock:hover {
+    background-color: #3e8e41;
+}
+
+/* === Responsivo === */
+@media (max-width: 768px) {
+    form {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    form input,
+    form textarea,
+    form select {
+        width: 90%;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #4A90E2;
+    color: white;
+}
+
+header h1 {
+    margin: 0;
+}
+
+.btn-logout {
+    padding: 8px 15px;
+    background-color: #E94E77;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-logout:hover {
+    background-color: #D43F62;
+}

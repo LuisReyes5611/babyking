@@ -1,0 +1,90 @@
+/* Contenedor principal */
+.producto-container {
+    max-width: 900px;
+    margin: 2rem auto;
+    display: flex;
+    gap: 2rem;
+    padding: 1rem;
+}
+
+/* Imagen del producto */
+.producto-imagen img {
+    max-width: 400px;
+    border-radius: 10px;
+}
+
+/* Información del producto */
+.producto-info {
+    flex: 1;
+}
+
+.producto-info h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.producto-info p.descripcion {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.producto-info p.precio {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.producto-info p.stock {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+/* Botón agregar al carrito */
+.btn-comprar {
+    background-color: #ffd700;
+    border: none;
+    padding: 0.7rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-comprar:hover {
+    background-color: #e6c200;
+}
+
+/* Header y navegación */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #fff8e1;
+    border-bottom: 1px solid #ffd700;
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    transition: 0.3s;
+}
+
+header nav ul li a:hover {
+    background-color: #ffd700;
+    border-radius: 5px;
+}
